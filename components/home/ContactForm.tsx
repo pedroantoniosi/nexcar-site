@@ -10,8 +10,8 @@ const carOptions = [
 
 export default function ContactForm() {
   return (
-    <section className="bg-neutral-800/50 w-full max-w-[40rem]">
-      <div className="w-full rounded-2xl border border-white/15 bg-white/[0.07] p-6 shadow-2xl shadow-black/40 backdrop-blur-xl ">
+    <section className=" w-full max-w-[40rem]">
+      <div className="w-full rounded-2xl border border-white/15 bg-neutral-950 p-6 shadow-2xl shadow-black/40 backdrop-blur-xl ">
         <form className="flex flex-col gap-5">
           <FormField
             label="Nome completo"

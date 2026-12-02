@@ -49,7 +49,8 @@ export default function SearchSelect({
         type="button"
         id={id}
         onClick={() => setIsOpen(!isOpen)}
-        className="flex w-full items-center justify-between rounded-lg border border-white/10 bg-[#171717] px-4 py-3 text-left text-white/80 outline-none focus:border-(--primary)"
+        className="flex w-full items-center justify-between rounded-lg border-2 border-white/10 bg-[#171717]
+         px-4 py-3 text-left text-white/80 outline-none focus:border-(--primary)"
       >
         <span className={selected ? "text-white" : "text-white/40"}>
           {selected?.label || placeholder}

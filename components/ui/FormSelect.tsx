@@ -29,7 +29,7 @@ export default function FormSelect({
         name={id}
         defaultValue=""
         required={required}
-        className="w-full rounded-lg border border-white/10 bg-[#171717] px-4 py-3
+        className="w-full rounded-lg border-2 border-white/10 bg-[#171717] px-4 py-3
          text-white/80 outline-none focus:border-(--primary) focus:ring-1 focus:ring-(--primary)"
       >
         <option value="" disabled>

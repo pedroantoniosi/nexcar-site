@@ -22,7 +22,7 @@ type CardProps = FeatureCardProps | NewsCardProps;
 export default function Card(props: CardProps) {
   if (props.variant === "news") {
     return (
-      <article className="group flex h-full min-h-0 flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#21222D] transition-all duration-300 hover:border-white/20">
+      <article className="group flex h-full min-h-0 flex-col overflow-hidden rounded-2xl border border-white/10 bg-neutral-950 transition-all duration-300 hover:border-white/20">
         <div className="relative min-h-0 flex-1 overflow-hidden bg-white/5">
           <img
             src={props.image}
@@ -33,7 +33,7 @@ export default function Card(props: CardProps) {
 
         <div className="flex shrink-0 flex-col gap-2 p-4">
           <div className="flex items-center justify-between gap-2">
-            <span className="text-xs font-semibold uppercase tracking-wider text-yellow-400">
+            <span className="text-xs font-semibold uppercase tracking-wider text-(--primary)">
               {props.category}
             </span>
 
@@ -48,7 +48,7 @@ export default function Card(props: CardProps) {
 
           <a
             href={props.href}
-            className="flex w-fit items-center gap-2 text-sm font-semibold text-yellow-400 transition-colors hover:text-yellow-300"
+            className="flex w-fit items-center gap-2 text-sm font-semibold text-(--primary) transition-colors hover:underline"
           >
             Leia mais <span aria-hidden="true">→</span>
           </a>
@@ -58,8 +58,8 @@ export default function Card(props: CardProps) {
   }
 
   return (
-    <article className="group flex flex-col gap-4 rounded-2xl border border-white/10 bg-[#21222D] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-yellow-400/40">
-      <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-yellow-400/10 text-yellow-400 transition-colors group-hover:bg-yellow-400 group-hover:text-black">
+    <article className="group flex flex-col gap-4 rounded-2xl border border-white/10 bg-neutral-950 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-(--primary)/40">
+      <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-(--primary)/10 text-(--primary) transition-colors group-hover:bg-(--primary) group-hover:text-black">
         {props.icon}
       </div>
 
