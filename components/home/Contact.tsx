@@ -4,10 +4,10 @@ export default function Contact() {
   return (
     <>
       <section
-        className="flex items-center bg-(--primary)
-      md:bg-[url('/assets/home/contact.png')] bg-end bg-left bg-no-repeat h-[50svh] w-full"
+        className=" 
+      md:bg-[url('/assets/home/contact.png')] bg-end bg-left bg-no-repeat "
       >
-        <Container className="flex items-center justify-end ">
+        <Container className="md:p-8 flex items-center justify-end min-h-svh h-[50svh] w-full">
           <ContactForm />
         </Container>
       </section>

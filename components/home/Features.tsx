@@ -1,48 +1,34 @@
-import { CalendarCheck, CarFront, Headset, ShieldCheck } from "lucide-react";
-
+import { CarFront, CreditCard, Headset, ShieldCheck } from "lucide-react";
 import Card from "../ui/Card";
 import Container from "../ui/Container";
 
-const features = [
-  {
-    icon: <CarFront />,
-    title: "Frota diversificada",
-    description:
-      "Carros e SUVs para atender diferentes necessidades e estilos de viagem.",
-  },
-  {
-    icon: <CalendarCheck />,
-    title: "Reserva simplificada",
-    description:
-      "Encontre seu veículo ideal e faça sua reserva de forma rápida e prática.",
-  },
-  {
-    icon: <ShieldCheck />,
-    title: "Segurança e confiança",
-    description:
-      "Veículos revisados e preparados para proporcionar tranquilidade em cada viagem.",
-  },
-  {
-    icon: <Headset />,
-    title: "Suporte especializado",
-    description:
-      "Atendimento dedicado para ajudar você em todas as etapas da locação.",
-  },
-];
-
 export default function Features() {
   return (
-    <section>
-      <Container className="grid gap-4 md:grid-cols-4">
-        {features.map((feature) => (
-          <Card
-            key={feature.title}
-            icon={feature.icon}
-            variant="feature"
-            title={feature.title}
-            description={feature.description}
-          />
-        ))}
+    <section className="min-h-[50svh] flex items-center">
+      <Container className="grid md:grid-cols-4 gap-4 ">
+        <Card
+          icon={<CarFront />}
+          title="Frota Selecionada"
+          description="Encontre veículos de qualidade para cada necessidade, com diferentes modelos e categorias."
+        />
+
+        <Card
+          icon={<ShieldCheck />}
+          title="Segurança e Confiança"
+          description="Alugue com tranquilidade, contando com veículos revisados e processos seguros."
+        />
+
+        <Card
+          icon={<CreditCard />}
+          title="Pagamento Facilitado"
+          description="Conte com opções de pagamento práticas e transparentes para sua locação."
+        />
+
+        <Card
+          icon={<Headset />}
+          title="Suporte Especializado"
+          description="Tenha assistência e atendimento sempre que precisar, durante toda a sua experiência."
+        />
       </Container>
     </section>
   );

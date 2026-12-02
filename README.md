@@ -7,5 +7,5 @@ npm install lucide-react
 # or
 npm i tailwind-merge
 # or
-bun dev
+npm run dev
 ```

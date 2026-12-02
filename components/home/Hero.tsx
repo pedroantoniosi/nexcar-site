@@ -2,10 +2,7 @@ import SearchBooking from "@/components/ui/SearchBooking";
 
 export default function Hero() {
   return (
-    <section
-      className="relative flex min-h-svh flex-col items-center justify-end 
-    bg-[url('/assets/home/banner.webp')] bg-cover bg-center px-4 pb-10"
-    >
+    <section className="relative flex min-h-svh flex-col items-center justify-end bg-[url('/assets/home/banner.webp')] bg-cover bg-center px-4 pb-10">
       <div className="absolute inset-0 bg-linear-to-b from-black/30 via-black/40 to-black/80" />
 
       <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center">

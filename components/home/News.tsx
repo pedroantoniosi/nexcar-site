@@ -1,11 +1,12 @@
 import Card from "../ui/Card";
+import Container from "../ui/Container";
 
 export default function News() {
   return (
-    <section className="w-full  px-6 py-16">
-      <div className="mx-auto grid w-full max-w-7xl grid-cols-1 gap-6 md:h-[65vh]  md:grid-cols-[1.5fr_1fr]">
+    <section className="w-full bg-neutral-950 px-6 py-16">
+      <Container className="flex h-180 grid-cols-1 md:grid-cols-2 gap-4 md:grid-rows-[500px]">
         {/* Card principal */}
-        <div className=" md:row-span-2">
+        <div className="w-full h-full min-h-0">
           <Card
             variant="news"
             title="Destaque principal"
@@ -18,28 +19,32 @@ export default function News() {
         </div>
 
         {/* Cards secundários */}
-        <div className="grid grid-rows-2 gap-6 md:min-h-0">
-          <Card
-            variant="news"
-            title="Novidades da Nexcar"
-            description="Conheça as novidades da nossa plataforma."
-            image="/assets/home/news-2.png"
-            category="Novidades"
-            date="01/12/2026"
-            href="/noticias/novidades"
-          />
+        <div className="flex w-full h-full min-h-0 flex-col gap-6">
+          <div className="min-h-0 flex-1">
+            <Card
+              variant="news"
+              title="Novidades da Nexcar"
+              description="Conheça as novidades da nossa plataforma."
+              image="/assets/home/news-2.png"
+              category="Novidades"
+              date="01/12/2026"
+              href="/noticias/novidades"
+            />
+          </div>
 
-          <Card
-            variant="news"
-            title="Nossa frota"
-            description="Conheça os veículos disponíveis para locação."
-            image="/assets/home/news-3.png"
-            category="Frota"
-            date="01/12/2026"
-            href="/noticias/frota"
-          />
+          <div className="min-h-0 flex-1">
+            <Card
+              variant="news"
+              title="Nossa frota"
+              description="Conheça os veículos disponíveis para locação."
+              image="/assets/home/news-3.png"
+              category="Frota"
+              date="01/12/2026"
+              href="/noticias/frota"
+            />
+          </div>
         </div>
-      </div>
+      </Container>
     </section>
   );
 }
