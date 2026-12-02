@@ -2,7 +2,7 @@ import Card from "../ui/Card";
 
 export default function News() {
   return (
-    <section className="w-full bg-neutral-950 px-6 py-16">
+    <section className="w-full  px-6 py-16">
       <div className="mx-auto grid w-full max-w-7xl grid-cols-1 gap-6 md:h-[65vh]  md:grid-cols-[1.5fr_1fr]">
         {/* Card principal */}
         <div className=" md:row-span-2">
