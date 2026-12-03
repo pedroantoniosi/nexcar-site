@@ -24,14 +24,14 @@ export default function Card(props: CardProps) {
     return (
       <article
         className="group flex flex-col h-full min-h-0  overflow-hidden 
-      rounded-2xl border border-white/10 bg-neutral-900 transition-all duration-300
+      rounded-2xl border border-white/10 bg-neutral-950 transition-all duration-300
        hover:border-white/20"
       >
         <div className="relative min-h-0 flex-1 overflow-hidden bg-white/5">
           <img
             src={props.image}
             alt={props.title}
-            className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="object-cover w-full h-full"
           />
         </div>
 
@@ -52,7 +52,7 @@ export default function Card(props: CardProps) {
 
           <a
             href={props.href}
-            className="flex w-fit items-center gap-2 text-sm font-semibold text-(--primary)  transition-colors hover:text-yellow-300"
+            className="flex w-fit items-center gap-2 text-sm font-semibold text-(--primary)  transition-colors  hover:underline"
           >
             Leia mais <span aria-hidden="true">→</span>
           </a>
@@ -64,7 +64,7 @@ export default function Card(props: CardProps) {
   return (
     <article
       className=" group flex flex-col gap-4 rounded-2xl border
-     border-white/10 bg-neutral-900 p-6 transition-all duration-300 
+     border-white/10 bg-neutral-950 p-6 transition-all duration-300 
      hover:-translate-y-1 hover:border-(--primary)"
     >
       <div

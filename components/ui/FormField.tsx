@@ -25,7 +25,8 @@ export default function FormField({
         type={type}
         placeholder={placeholder}
         required={required}
-        className="w-full rounded-lg border border-white/10 bg-white/[0.06] px-4 py-3 text-white outline-none placeholder:text-white/30 focus:border-(--primary) focus:ring-1 focus:ring-(--primary)"
+        className="w-full rounded-lg border border-white/10 bg-white/3 px-4 py-3
+         text-white outline-none placeholder:text-white/30 focus:border-(--primary) focus:ring-1 focus:ring-(--primary)"
       />
     </div>
   );

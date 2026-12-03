@@ -3,8 +3,8 @@ import Container from "../ui/Container";
 
 export default function News() {
   return (
-    <section className="w-full bg-neutral-950 px-6 py-16">
-      <Container className="flex h-180 grid-cols-1 md:grid-cols-2 gap-4 md:grid-rows-[500px]">
+    <section className="w-full px-6 py-16">
+      <Container className="grid md:grid-cols-2 gap-4 md:grid-rows-[700px]">
         {/* Card principal */}
         <div className="w-full h-full min-h-0">
           <Card

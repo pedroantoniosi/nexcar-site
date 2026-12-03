@@ -50,7 +50,7 @@ export default function SearchBooking() {
       <form
         onSubmit={handleSubmit}
         className="mx-auto flex w-full max-w-6xl flex-col gap-6 rounded-2xl border border-white/20
-         p-5 shadow-2xl bg-neutral-950/80 backdrop-blur-xl sm:p-7"
+         p-5 shadow-2xl bg-neutral-950/20 backdrop-blur-xl sm:p-7"
       >
         {/* Header */}
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
@@ -108,7 +108,7 @@ export default function SearchBooking() {
             </label>
 
             <div className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 px-3 py-3 transition-colors focus-within:border-[#FFFF00]/60">
-              <MapPin size={19} className="shrink-0 text-[#FFFF00]" />
+              <MapPin size={19} className="shrink-0 text(--primary)" />
 
               <input
                 id="location"
@@ -131,7 +131,7 @@ export default function SearchBooking() {
             </label>
 
             <div className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 px-3 py-3 transition-colors focus-within:border-[#FFFF00]/60">
-              <CalendarDays size={19} className="shrink-0 text-[#FFFF00]" />
+              <CalendarDays size={19} className="shrink-0 text(--primary)" />
 
               <input
                 id="pickupDate"
@@ -153,7 +153,7 @@ export default function SearchBooking() {
             </label>
 
             <div className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 px-3 py-3 transition-colors focus-within:border-[#FFFF00]/60">
-              <CalendarDays size={19} className="shrink-0 text-[#FFFF00]" />
+              <CalendarDays size={19} className="shrink-0 text(--primary)" />
 
               <input
                 id="returnDate"

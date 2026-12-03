@@ -10,7 +10,7 @@ const carOptions = [
 
 export default function ContactForm() {
   return (
-    <section className="bg-neutral-900 w-full max-w-150">
+    <section className="bg-neutral-950 w-full max-w-150">
       <div className="w-full rounded-2xl border border-white/15  p-6 shadow-2xl shadow-black/40 backdrop-blur-xl ">
         <form className="flex flex-col gap-5">
           <FormField
@@ -69,7 +69,7 @@ export default function ContactForm() {
               rows={4}
               placeholder="Escreva sua mensagem..."
               required
-              className="w-full resize-none rounded-lg border border-white/10 bg-white/[0.06] px-4 py-3
+              className="w-full resize-none rounded-lg border border-white/10 bg-white/3 px-4 py-3
                text-white outline-none placeholder:text-white/30 focus:border-(--primary) focus:ring-1 focus:ring-(--primary)"
             />
           </div>
