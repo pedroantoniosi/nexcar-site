@@ -1,5 +1,5 @@
 interface FormFieldProps {
-  label: string;
+  label?: string;
   id: string;
   type?: React.HTMLInputTypeAttribute;
   placeholder?: string;

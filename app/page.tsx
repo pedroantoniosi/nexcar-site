@@ -5,7 +5,7 @@ import News from "@/components/home/News";
 
 export default function Home() {
   return (
-    <div className="min-h-svh flex flex-col gap-8 md:gap-16 bg-[#050405]">
+    <div className="min-h-svh flex flex-col gap-8 md:gap-16 bg-[#040404]">
       <Hero />
       <Features />
       <News />
